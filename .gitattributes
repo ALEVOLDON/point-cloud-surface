@@ -4,4 +4,9 @@
 *.md text eol=lf
 *.blend binary
 *.png binary
-
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
